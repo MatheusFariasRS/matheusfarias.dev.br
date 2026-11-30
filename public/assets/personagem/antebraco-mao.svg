@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="62" height="24" viewBox="0 0 62 24">
+  <!-- cotovelo em (10,12), centro da mão em (50,12) -->
+  <path d="M10 12H46" stroke="#0b0a10" stroke-width="21" stroke-linecap="round"/>
+  <path d="M10 12H46" stroke="#e5a075" stroke-width="15" stroke-linecap="round"/>
+  <path d="M10 7h8v5h8v-6h8v8h-6v5h-12v-5h-6Z" fill="#35506b"/>
+  <path d="M18 7h6v4h-6ZM30 15h8v4h-8Z" fill="#9a4f3f"/>
+  <rect x="41" y="2" width="19" height="20" rx="7" fill="#e5a075" stroke="#0b0a10" stroke-width="3"/>
+  <path d="M49 8H59M49 13H59M49 18H58" stroke="#a8654a" stroke-width="2"/>
+</svg>

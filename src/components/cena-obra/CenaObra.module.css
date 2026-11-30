@@ -1,0 +1,22 @@
+/*
+ * O desenho se estende além do viewBox (overflow visível) para a sala
+ * preencher qualquer proporção de tela.
+ */
+.cena {
+  display: block;
+  flex: 1 1 0;
+  height: 0;
+  width: 100%;
+  min-height: 0;
+  overflow: visible;
+}
+
+/* No celular, aproxima a obra e corta as laterais. */
+@media (max-width: 640px) {
+  .cena {
+    flex: none;
+    height: auto;
+    width: 135%;
+    margin-left: -21%;
+  }
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="56" height="26" viewBox="0 0 56 26">
+  <!-- ombro em (10,13), cotovelo em (46,13) -->
+  <path d="M10 13H46" stroke="#0b0a10" stroke-width="24" stroke-linecap="round"/>
+  <path d="M10 13H46" stroke="#e5a075" stroke-width="18" stroke-linecap="round"/>
+  <path d="M28 6h6v6h6v8h-10v-5h-6Z" fill="#35506b"/>
+  <path d="M40 7h6v5h-6ZM22 17h8v4h-8Z" fill="#9a4f3f"/>
+  <path d="M10 13H24" stroke="#1c1a24" stroke-width="22" stroke-linecap="round"/>
+</svg>

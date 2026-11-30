@@ -1,0 +1,59 @@
+.pagina {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100svh;
+  min-height: 520px;
+  overflow: hidden;
+  background: #101524;
+  color: #f4f4f4;
+}
+
+.texto {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 72px 16px 0;
+  text-align: center;
+}
+
+.texto h1 {
+  font-size: clamp(1.8rem, 5vw, 2.8rem);
+}
+
+.aviso {
+  padding: 6px 16px;
+  background: #f2b816;
+  color: #0d0d12;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.links {
+  display: flex;
+  gap: 12px;
+}
+
+.links a {
+  padding: 6px 16px;
+  border: 2px solid #4a5064;
+  font-weight: 700;
+}
+
+.links a:hover,
+.links a:focus-visible {
+  border-color: #39ff9c;
+  color: #39ff9c;
+}
+
+/* No celular o piso continua abaixo da cena. */
+@media (max-width: 640px) {
+  .pagina {
+    background: linear-gradient(#101524 70%, #2a3042 70%);
+  }
+}

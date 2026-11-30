@@ -1,0 +1,44 @@
+.led {
+  fill: #39ff9c;
+  animation: piscar 0.9s steps(1) infinite;
+}
+
+.ledAzul {
+  fill: #00d4ff;
+  animation: piscar 0.55s steps(1) infinite;
+}
+
+.cabo {
+  transform-box: fill-box;
+  transform-origin: top center;
+  animation: balancar 3.5s ease-in-out infinite alternate;
+}
+
+.etiqueta {
+  fill: #9aa0ad;
+  font: bold 10px monospace;
+}
+
+.terminal {
+  fill: #39ff9c;
+  font: bold 15px monospace;
+}
+
+@keyframes piscar {
+  50% {
+    opacity: 0.2;
+  }
+}
+
+@keyframes balancar {
+  from { transform: rotate(-4deg); }
+  to { transform: rotate(4deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .led,
+  .ledAzul,
+  .cabo {
+    animation: none;
+  }
+}

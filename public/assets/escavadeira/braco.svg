@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="36" viewBox="0 0 180 36">
+  <!-- articulações em (15,18) e (165,18) -->
+  <path d="M15 18H165" stroke="#0d0d12" stroke-width="30" stroke-linecap="round"/>
+  <path d="M15 18H165" stroke="#f2b816" stroke-width="20" stroke-linecap="round"/>
+  <path d="M42 18H128" stroke="#c78a0a" stroke-width="6"/>
+  <circle cx="15" cy="18" r="8" fill="#c9ccd4" stroke="#0d0d12" stroke-width="4"/>
+</svg>
