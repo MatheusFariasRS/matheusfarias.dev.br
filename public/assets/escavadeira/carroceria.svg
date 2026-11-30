@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="70" viewBox="0 0 260 70">
+  <path d="M3 16L18 3H242L257 18V67H3Z" fill="#f2b816" stroke="#0d0d12" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M6 52H254V64H6Z" fill="#c78a0a"/>
+  <path d="M16 20H54M16 30H54M16 40H54" stroke="#0d0d12" stroke-width="4"/>
+  <rect x="78" y="18" width="146" height="26" fill="#0d0d12"/>
+  <text x="151" y="36" text-anchor="middle" font-family="monospace" font-size="15" font-weight="bold" fill="#39ff9c">&gt;_ DEPLOY-01</text>
+</svg>
