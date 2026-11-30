@@ -1,0 +1,29 @@
+.motor {
+  animation: tremer 0.24s steps(2, jump-none) infinite;
+}
+
+.giroflex {
+  fill: #ff7a1a;
+  stroke: #0d0d12;
+  stroke-width: 3;
+  animation: alertar 0.8s steps(1) infinite;
+}
+
+@keyframes tremer {
+  to {
+    transform: translateY(1px);
+  }
+}
+
+@keyframes alertar {
+  50% {
+    fill: #ffe08a;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .motor,
+  .giroflex {
+    animation: none;
+  }
+}
